@@ -4,7 +4,7 @@
 
 [Abrir a HQ e jogar Operação Jezero](https://kalyla-pinheiro.github.io/missao-perseverance/)
 
-![Os seis quadros da missão do Perseverance, do lançamento ao envio dos dados à Terra](./imagens/hq-perseverance.png)
+![Os seis quadros da missão do Perseverance, do lançamento ao envio dos dados à Terra](./hq-perseverance.png)
 
 Você está no controle do Perseverance. Sua missão é chegar a uma rocha na cratera Jezero, investigar sua composição e enviar os resultados à Terra. Qual caminho você escolheria se o atalho estivesse bloqueado por pedras?
 
