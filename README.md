@@ -266,7 +266,7 @@ Professores podem baixar o recurso e adaptar textos, atividades e situações de
 |---|---|
 | [`index.html`](./index.html) | Código da HQ interativa e da simulação. |
 | [`hq-perseverance.png`](./hq-perseverance.png) | Imagem de apresentação dos seis quadros da HQ. |
-| [`materiais/Ficha_de_Missao_Perseverance.pdf`](./materiais/Ficha_de_Missao_Perseverance.pdf) | Ficha de registro e avaliação para impressão. |
+| [`materiais/Ficha_de_Missao_Perseverance.pdf`](Ficha_de_Missao_Perseverance.pdf) | Ficha de registro e avaliação para impressão. |
 | [`README.md`](./README.md) | Documentação do recurso educacional. |
 
 ---
