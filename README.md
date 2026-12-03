@@ -156,7 +156,7 @@ Essa discussão contribui para relacionar as ações realizadas no jogo ao pensa
 
 ## 5. Ficha de Missão da Dupla
 
-**[Baixar a Ficha de Missão do Perseverance (PDF)](./materiais/Ficha_de_Missao_Perseverance.pdf)**
+**[Baixar a Ficha de Missão do Perseverance (PDF)](Ficha_de_Missao_Perseverance.pdf)**
 
 A **Ficha de Missão da Dupla** é um material complementar desenvolvido para registrar as decisões dos estudantes durante a simulação.
 
