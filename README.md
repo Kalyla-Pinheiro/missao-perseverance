@@ -299,7 +299,7 @@ O recurso não representa uma reprodução integral das operações reais do Per
 
 **Kalyla Pinheiro**
 
-Atividade 04 — Recurso Educacional Aberto (REA)
+Atividade 04 - Recurso Educacional Aberto (REA)
 
 Disciplina: **Educação em Computação**
 
